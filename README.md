@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Dareen Al-Shamrani 
 
-<!--
-**dareenalshamrani/dareenalshamrani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student
 
-Here are some ideas to get you started:
+Currently learning Python and programming fundamentals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Exploring software engineering and different areas of technology.
+
+My goal is to build strong technical foundations and create meaningful projects.
+
+---
+
+### Current Focus
+- Python
+- Computer Science Fundamentals
+- Problem Solving
+- Git & GitHub
+
+### Connect with me
+- GitHub: [@dareenalshamrani](https://github.com/dareenalshamrani)
